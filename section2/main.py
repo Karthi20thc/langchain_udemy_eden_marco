@@ -37,7 +37,8 @@ Musk's political activities, views, and statements have made him a polarizing fi
     # llm = ChatOpenAI(temperature=0, model="gpt-5")
     # chain = summary_prompt_template | llm
 
-    llm = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite")
+    # llm = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite")
+    llm = ChatOllama(temperature=0, model="gemma3:270m")
 
     chain = summary_prompt_template | llm
 
